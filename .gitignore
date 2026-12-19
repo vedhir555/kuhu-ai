@@ -1,0 +1,9 @@
+﻿venv/
+__pycache__/
+out*/
+data/
+data_tb/
+logs/
+*.zip
+*.safetensors
+.env

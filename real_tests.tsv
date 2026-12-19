@@ -1,0 +1,10 @@
+રમેશને ફોન કરો	unknown
+મીનાને મેસેજ મોકલો કે હું મોડો આવીશ	send_message|name=મીના
+બિઝનેસ હબ ખોલો	open_screen|screen=business_hub
+સાંજે 6 વાગ્યે દવા લેવાનું યાદ અપાવો	set_reminder
+મારી નજીક ઇલેક્ટ્રિશિયન શોધો	find_business|category=electrician|near_me=true
+સરકારી યોજનાઓ બતાવો	unknown
+રમેશ ને કૉલ કર	unknown
+ડાયરી ખોલ	open_screen|screen=diary
+કાલે સવારે 7 વાગ્યે મીટિંગ રિમાઇન્ડર મૂક	set_reminder
+ડૉક્ટર શોધી આપો	find_business|category=doctor
